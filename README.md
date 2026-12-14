@@ -192,10 +192,3 @@ Further optimization is required to achieve complete coverage of the specified 1
 **Manax Anand**
 
 Indian Institute of Technology Gandhinagar (IITGN)
-
-
-
----
-
-This repository documents an academic circuit design and simulation project. All reported project results are simulation-based and do not represent fabricated-silicon measurements.
-
